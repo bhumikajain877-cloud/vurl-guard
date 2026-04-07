@@ -1,0 +1,16 @@
+{
+  "name": "vulnguard-vulnerability-scanner",
+  "version": "1.0.0",
+  "description": "A prototype website vulnerability scanner — checks HTTPS, weak passwords, and open ports.",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "node backend/server.js"
+  },
+  "dependencies": {},
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "author": "VulnGuard",
+  "license": "MIT"
+}
